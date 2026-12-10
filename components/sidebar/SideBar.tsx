@@ -109,7 +109,7 @@ export const SideProfile = () => {
             className="flex-1 border-border text-xs hover:border-primary hover:bg-transparent hover:text-primary"
             asChild
           >
-            <a href="/Resume UPDATED.pdf" download>
+            <a href="/Resume%20-%20Angelo%20Santiago.pdf" download>
               <FileText className="mr-1.5 h-3 w-3" />
               Resume
             </a>

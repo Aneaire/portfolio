@@ -757,7 +757,7 @@ function StationContent({
         </div>
         <a
           className={styles.primaryButton}
-          href="/Resume%20UPDATED.pdf"
+          href="/Resume%20-%20Angelo%20Santiago.pdf"
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -864,7 +864,7 @@ function StationContent({
         </article>
         <a
           className={styles.primaryButton}
-          href="/Resume%20UPDATED.pdf"
+          href="/Resume%20-%20Angelo%20Santiago.pdf"
           target="_blank"
           rel="noopener noreferrer"
         >
