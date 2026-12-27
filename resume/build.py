@@ -54,6 +54,8 @@ PROJECTS = [
      "internal RAG platform for a roofing company: sales-training role-play, grounded knowledge base, public API over the same index."),
     ("WellChat AI",
      "mental-health companion with dual-persona Gemini routing, crisis detection, PayMongo subscriptions. React 19, Convex, Clerk."),
+    ("Slick Custom Auto",
+     "cinematic site for a Dubai custom-build and mobile-maintenance workshop: scroll-driven hero, finish study, WhatsApp enquiry. React, Vite, GSAP; Vercel."),
     ("n8n Automation Suite",
      "production workflows on Railway: lead capture, quote handlers, booking reports, drip campaigns."),
 ]
@@ -144,8 +146,8 @@ HTML = f"""<!doctype html>
   .p2 {{ background:#fff; color:#111; padding:8.8mm 8.4mm 0 8.8mm; }}
   .p2 .h2 {{ font-family:'Poppins',sans-serif; font-size:17.5pt; font-weight:700; letter-spacing:.3pt;
              text-transform:uppercase; margin:0 0 2.6mm; }}
-  .p2 ul {{ list-style:none; margin-bottom:6.5mm; }}
-  .p2 li {{ position:relative; padding-left:5mm; font-size:12.1pt; line-height:17.4pt; }}
+  .p2 ul {{ list-style:none; margin-bottom:5.4mm; }}
+  .p2 li {{ position:relative; padding-left:5mm; font-size:12.1pt; line-height:17pt; }}
   .p2 li:before {{ content:""; position:absolute; left:1.2mm; top:2.9mm; width:1.5mm; height:1.5mm;
                    border-radius:50%; background:#111; }}
 </style></head>

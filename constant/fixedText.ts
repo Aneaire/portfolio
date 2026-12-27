@@ -349,6 +349,15 @@ export const projects: Project[] = [
     status: "live",
   },
   {
+    name: "Slick Custom Auto",
+    nameDesc: "Automotive Custom Build & Maintenance Site",
+    desc: "A cinematic, scroll-driven website for Slick Custom Auto, a custom-build, restoration, and mobile-maintenance workshop in Al Quoz, Dubai. The experience pairs a hero film with a three-chapter Vision, Craft, and Character sequence, a mobile-care package comparison, an interactive finish study, and an accessible enquiry dialog that prepares a WhatsApp draft. Built with React, TypeScript, Vite, and GSAP, with responsive desktop and mobile video encodes, reduced-motion and save-data fallbacks, and silent playback throughout. Deployed on Vercel.",
+    image: "/slick-custom-auto.png",
+    link: "https://slick-custom-auto.vercel.app/",
+    tools: ["React", "TypeScript", "Vite", "GSAP", "Vercel"],
+    status: "live",
+  },
+  {
     name: "Hometown Roofing TX",
     nameDesc: "Roofing & Restoration Business Site",
     desc: "Completely rebuilt the Hometown Roofing & Restoration website from Wix to a custom React application — delivering a faster, fully responsive, and maintainable site. Migrated all existing content and pages while modernizing the UI. Implemented form automations using n8n to handle lead capture and service inquiries, and set up automated email drip campaigns to nurture prospects from first contact through follow-up — replacing manual outreach with a hands-off pipeline that runs on submission.",
